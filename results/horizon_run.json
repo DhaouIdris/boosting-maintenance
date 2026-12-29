@@ -1,0 +1,25 @@
+{
+  "sha256": "964b906d047384999786a4341fd6dacb5d6da464ac71b9bf0f24e0f8f200d96a",
+  "end_train": "2024-09-30",
+  "n_train": 375654,
+  "n_test": 87610,
+  "test_mondays": 52,
+  "assets": 2171,
+  "horizons": [
+    30,
+    60,
+    90
+  ],
+  "leads": [
+    0,
+    7
+  ],
+  "params": {
+    "max_iter": 80,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "learning_rate": 0.06,
+    "early_stopping": false,
+    "random_state": 20
+  }
+}
