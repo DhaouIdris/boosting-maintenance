@@ -1,0 +1,30 @@
+{
+  "sha256": "964b906d047384999786a4341fd6dacb5d6da464ac71b9bf0f24e0f8f200d96a",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "fit_seconds": {
+    "logistic": 1.148864094000146,
+    "boost": 1.801964665000014,
+    "direct_window": 1.7553431549999914,
+    "hazard": 5.61121272399987
+  },
+  "params": {
+    "max_iter": 80,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "learning_rate": 0.06,
+    "early_stopping": false,
+    "random_state": 20
+  },
+  "n_train": 388825,
+  "n_test": 87610,
+  "n_excluded": 8047,
+  "n_periods": 1316968,
+  "n_assets": 2171,
+  "train_end": "2024-11-25",
+  "test_start": "2025-01-06",
+  "test_end": "2025-12-29",
+  "n_weeks": 52
+}
